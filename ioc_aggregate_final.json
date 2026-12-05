@@ -1,0 +1,63 @@
+{
+ "dataset": "cleaned_CTI2Attacker.csv",
+ "reports": 1207,
+ "order": "CSV row order == ascending index",
+ "policy": {
+  "novel_policy": "add_all",
+  "max_calls_per_report": 100,
+  "max_nodes_per_report": 100,
+  "max_edges_per_call": 5,
+  "threatcluster": false,
+  "sources": [
+   "rapiddns",
+   "otx"
+  ],
+  "selector": "prior"
+ },
+ "totals": {
+  "nodes": 6009,
+  "seed_nodes": 4781,
+  "novel_nodes": 1228,
+  "edges": 7708,
+  "pairs": 7650,
+  "edges_between_seeds": 4197,
+  "closed_loop_edges": 6480,
+  "calls": 13705,
+  "closed_loop_calls": 2034,
+  "reports_with_edges": 154,
+  "reports_with_seed_edges": 154
+ },
+ "edges_by_method": {
+  "pulse_cooccurrence_lookup": 7213,
+  "passive_dns_lookup": 257,
+  "url_list_lookup": 165,
+  "subdomain_lookup": 33,
+  "reverse_ip_lookup": 27,
+  "domain_dns_lookup": 13
+ },
+ "edges_by_source": {
+  "AlienVault OTX": 7635,
+  "RapidDNS": 73
+ },
+ "edge_type_pairs": {
+  "IOC-Fingerprint/Signature--IOC-Fingerprint/Signature": 3370,
+  "IOC-URL/Path--IOC-URL/Path": 1082,
+  "IOC-Domain--IOC-URL/Path": 730,
+  "IOC-Domain--IOC-Domain": 642,
+  "IOC-Domain--IOC-Fingerprint/Signature": 597,
+  "IOC-Fingerprint/Signature--IOC-URL/Path": 414,
+  "IOC-Domain--IOC-IP Address": 339,
+  "IOC-Fingerprint/Signature--IOC-IP Address": 283,
+  "IOC-IP Address--IOC-IP Address": 77,
+  "IOC-Fingerprint/Signature--IOC-Vulnerability": 60,
+  "IOC-IP Address--IOC-URL/Path": 35,
+  "IOC-Email--IOC-Fingerprint/Signature": 25,
+  "IOC-URL/Path--IOC-Vulnerability": 21,
+  "IOC-Domain--IOC-Email": 10,
+  "IOC-IP Address--IOC-Vulnerability": 9,
+  "IOC-Email--IOC-IP Address": 6,
+  "IOC-Domain--IOC-Vulnerability": 5,
+  "IOC-Email--IOC-URL/Path": 3
+ },
+ "reports_with_novel_nodes": 116
+}
